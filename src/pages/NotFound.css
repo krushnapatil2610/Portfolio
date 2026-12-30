@@ -1,0 +1,38 @@
+.not-found {
+  min-height: calc(100dvh - var(--header-height) - 220px);
+  display: grid;
+  place-items: center;
+  padding-block: 4rem;
+}
+
+.not-found__inner {
+  display: flex;
+  justify-content: center;
+}
+
+.not-found__card {
+  max-width: 540px;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.not-found__title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.18;
+}
+
+.not-found__title em {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--accent-ink);
+}
+
+.not-found__desc {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}

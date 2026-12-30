@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('color-scheme');
+          const meta = document.querySelector('meta[name="color-scheme"]');
+          if (saved === 'light' || saved === 'dark') {
+            if (meta) meta.content = saved;
+            document.documentElement.dataset.theme = saved;
+          } else {
+            if (meta) meta.content = 'light dark';
+            delete document.documentElement.dataset.theme;
+          }
+        } catch {
+          // Ignore storage access errors when site data is blocked
+        }
+      })();
+    </script>
+
+    <title>Krushna Patil — Developer · Designer · Creative Thinker</title>
+    <meta
+      name="description"
+      content="Portfolio of Krushna Patil — Information Technology engineering student at R. C. Patel Institute of Technology, Shirpur. Frontend development, UI/UX design, creative direction, and competitive programming."
+    />
+    <meta name="author" content="Krushna Patil" />
+    <meta
+      name="keywords"
+      content="Krushna Patil, Frontend Developer, UI/UX Designer, Creative Thinker, RCPIT Shirpur, Portfolio, React, Figma, CodeCore"
+    />
+
+    <!-- Open Graph / Social Media Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Krushna Patil — Developer · Designer · Creative Thinker" />
+    <meta
+      property="og:description"
+      content="Building ideas into meaningful digital experiences. Explore verified software projects, Figma UI/UX case studies, Canva brand work, and coding journey."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Krushna Patil — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Building ideas into meaningful digital experiences."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

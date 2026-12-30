@@ -1,0 +1,323 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-media {
+  position: relative;
+  min-height: 196px;
+  padding: 1.15rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  background: linear-gradient(135deg, var(--bg-secondary), var(--lavender));
+}
+
+.project-media--codecore {
+  background: linear-gradient(135deg, var(--lavender), var(--accent-secondary));
+}
+
+.project-media--dsa {
+  background: linear-gradient(135deg, var(--bg-secondary), var(--card));
+}
+
+.project-media--notion {
+  background: linear-gradient(140deg, var(--bg-secondary), rgba(248, 201, 218, 0.55));
+}
+
+.project-media--image {
+  padding: 0;
+  min-height: 210px;
+}
+
+.project-media--image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blueprint-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.72rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+}
+
+.blueprint-notes-mock {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.blueprint-notes-mock__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.blueprint-notes-mock__bar span:not(:last-child),
+.blueprint-notes-mock__bar span:only-child {
+  display: inline-block;
+}
+
+.blueprint-notes-mock__bar:has(> span:nth-child(3)) span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--border);
+}
+
+.blueprint-notes-mock__lines {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.blueprint-notes-mock__lines .line {
+  height: 8px;
+  border-radius: 99px;
+  background-color: var(--bg-secondary);
+}
+
+.blueprint-notes-mock__lines .line--title {
+  width: 58%;
+  height: 10px;
+  background-color: var(--lavender);
+}
+
+.blueprint-notes-mock__lines .line--short {
+  width: 72%;
+}
+
+.codecore-preview-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  padding: 0.95rem 1.05rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.codecore-preview-card__domain {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent-ink);
+}
+
+.codecore-preview-card__caption {
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.recursion-diagram {
+  display: grid;
+  justify-items: center;
+  gap: 0.65rem;
+  padding-block: 0.25rem;
+}
+
+.rec-branches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.rec-node {
+  padding: 0.32rem 0.72rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.rec-node--root {
+  background-color: var(--lavender);
+  font-weight: 600;
+}
+
+.project-card__body {
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.project-card__category {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-ink);
+}
+
+.project-card__status {
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--bg-secondary);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.project-card__status.is-progress {
+  background-color: rgba(247, 184, 206, 0.45);
+  color: var(--text);
+}
+
+.project-card__title {
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.28;
+}
+
+.project-card__summary {
+  margin-top: 0.65rem;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.project-card__tech {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tech-chip {
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--bg-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.project-card__actions {
+  margin-top: auto;
+  padding-top: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+/* Native <dialog> project modal */
+.project-modal {
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  width: min(640px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2.5rem);
+  background-color: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow-hover);
+}
+
+.project-modal::backdrop {
+  background-color: var(--backdrop-scrim);
+  backdrop-filter: blur(5px);
+}
+
+.project-modal__content {
+  padding: clamp(1.35rem, 3vw, 2rem);
+  display: grid;
+  gap: 1.25rem;
+}
+
+.project-modal__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.project-modal__title {
+  margin-top: 0.3rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+  line-height: 1.22;
+}
+
+.modal-close-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-secondary);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.modal-close-btn:hover {
+  border-color: var(--accent-primary);
+  background-color: var(--lavender);
+}
+
+.project-modal .project-media {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.project-modal__details {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text-muted);
+}
+
+.project-modal__subhead {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-ink);
+  margin-bottom: 0.65rem;
+}
+
+.project-modal__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}

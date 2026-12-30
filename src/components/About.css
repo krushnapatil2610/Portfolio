@@ -1,0 +1,184 @@
+.about-layout {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 920px) {
+  .about-layout {
+    grid-template-columns: 0.9fr 1.25fr;
+    gap: 2.5rem;
+  }
+}
+
+.about-media-col {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.about-photo-card {
+  padding: 0.85rem;
+}
+
+.about-photo-card__img-wrap {
+  aspect-ratio: 4 / 3;
+  border-radius: calc(var(--radius-lg) - 6px);
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+}
+
+.about-photo-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.about-photo-card__caption {
+  padding: 0.9rem 0.4rem 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.about-photo-card__caption strong {
+  font-size: 1rem;
+}
+
+.about-photo-card__caption span {
+  font-size: 0.82rem;
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.education-card {
+  padding: 1.35rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.education-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--lavender), var(--accent-secondary));
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.education-card__label {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-ink);
+}
+
+.education-card__degree {
+  margin-top: 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.education-card__school {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.education-card__years {
+  display: inline-block;
+  margin-top: 0.55rem;
+  padding: 0.22rem 0.68rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.about-copy-col {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.about-prose {
+  padding: clamp(1.4rem, 3vw, 2.1rem);
+  display: grid;
+  gap: 1rem;
+}
+
+.about-prose p {
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: var(--text);
+}
+
+.about-prose p:first-child {
+  font-size: 1.12rem;
+  font-weight: 500;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 1rem;
+}
+
+.highlight-card {
+  height: 100%;
+  padding: 1.25rem;
+}
+
+.highlight-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.highlight-card__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background-color: var(--lavender);
+  color: var(--text);
+}
+
+.highlight-card__head h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.highlight-card__list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.highlight-card__list li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.highlight-card__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+}
